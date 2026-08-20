@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hospital_dashboard_admin,hospital.dashboard.admin,model_hospital_dashboard,hospital_management.group_hospital_admin,1,1,1,1
+access_hospital_dashboard_user,hospital.dashboard.user,model_hospital_dashboard,hospital_management.group_hospital_user,1,0,0,0
+
+access_hospital_user_admin,hospital.user.admin,model_hospital_user,hospital_management.group_hospital_admin,1,1,1,1
+access_hospital_user_user,hospital.user.user,model_hospital_user,hospital_management.group_hospital_user,1,0,0,0
+
+access_hospital_department_admin,hospital.department.admin,model_hospital_department,hospital_management.group_hospital_admin,1,1,1,1
+access_hospital_department_user,hospital.department.user,model_hospital_department,hospital_management.group_hospital_user,1,1,0,0
+
+access_hospital_designation_admin,hospital.designation.admin,model_hospital_designation,hospital_management.group_hospital_admin,1,1,1,1
+access_hospital_designation_user,hospital.designation.user,model_hospital_designation,hospital_management.group_hospital_user,1,0,0,0
+
+access_hospital_reporting_person_admin,hospital.reporting.person.admin,model_hospital_reporting_person,hospital_management.group_hospital_admin,1,1,1,1
+access_hospital_reporting_person_user,hospital.reporting.person.user,model_hospital_reporting_person,hospital_management.group_hospital_user,1,0,0,0

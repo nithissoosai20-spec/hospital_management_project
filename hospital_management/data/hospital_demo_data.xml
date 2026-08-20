@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    <!-- ================================================= -->
+    <!-- DEPARTMENTS -->
+    <!-- ================================================= -->
+
+    <record id="department_doctor" model="hospital.department">
+        <field name="name">Doctor</field>
+    </record>
+
+    <record id="department_receptionist" model="hospital.department">
+        <field name="name">Receptionist</field>
+    </record>
+
+    <record id="department_pharmacist" model="hospital.department">
+        <field name="name">Pharmacist</field>
+    </record>
+
+    <record id="department_nurse" model="hospital.department">
+        <field name="name">Nurse</field>
+    </record>
+
+    <record id="department_staff" model="hospital.department">
+        <field name="name">Staff</field>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- DOCTOR DESIGNATIONS -->
+    <!-- ================================================= -->
+
+    <record id="designation_senior_doctor" model="hospital.designation">
+        <field name="name">Senior Doctor</field>
+        <field name="department_id" ref="department_doctor"/>
+    </record>
+
+    <record id="designation_junior_doctor" model="hospital.designation">
+        <field name="name">Junior Doctor</field>
+        <field name="department_id" ref="department_doctor"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- RECEPTIONIST DESIGNATIONS -->
+    <!-- ================================================= -->
+
+    <record id="designation_reception_manager" model="hospital.designation">
+        <field name="name">Reception Manager</field>
+        <field name="department_id" ref="department_receptionist"/>
+    </record>
+
+    <record id="designation_receptionist" model="hospital.designation">
+        <field name="name">Receptionist</field>
+        <field name="department_id" ref="department_receptionist"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- PHARMACIST DESIGNATIONS -->
+    <!-- ================================================= -->
+
+    <record id="designation_chief_pharmacist" model="hospital.designation">
+        <field name="name">Chief Pharmacist</field>
+        <field name="department_id" ref="department_pharmacist"/>
+    </record>
+
+    <record id="designation_pharmacist" model="hospital.designation">
+        <field name="name">Pharmacist</field>
+        <field name="department_id" ref="department_pharmacist"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- NURSE DESIGNATIONS -->
+    <!-- ================================================= -->
+
+    <record id="designation_head_nurse" model="hospital.designation">
+        <field name="name">Head Nurse</field>
+        <field name="department_id" ref="department_nurse"/>
+    </record>
+
+    <record id="designation_staff_nurse" model="hospital.designation">
+        <field name="name">Staff Nurse</field>
+        <field name="department_id" ref="department_nurse"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- STAFF DESIGNATIONS -->
+    <!-- ================================================= -->
+
+    <record id="designation_admin_officer" model="hospital.designation">
+        <field name="name">Admin Officer</field>
+        <field name="department_id" ref="department_staff"/>
+    </record>
+
+    <record id="designation_office_assistant" model="hospital.designation">
+        <field name="name">Office Assistant</field>
+        <field name="department_id" ref="department_staff"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- DOCTOR REPORTING PERSONS -->
+    <!-- ================================================= -->
+
+    <record id="reporting_doctor_arun" model="hospital.reporting.person">
+        <field name="name">Dr. Arun</field>
+        <field name="department_id" ref="department_doctor"/>
+    </record>
+
+    <record id="reporting_doctor_priya" model="hospital.reporting.person">
+        <field name="name">Dr. Priya</field>
+        <field name="department_id" ref="department_doctor"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- RECEPTIONIST REPORTING PERSONS -->
+    <!-- ================================================= -->
+
+    <record id="reporting_reception_manager" model="hospital.reporting.person">
+        <field name="name">Reception Manager</field>
+        <field name="department_id" ref="department_receptionist"/>
+    </record>
+
+    <record id="reporting_front_office_manager" model="hospital.reporting.person">
+        <field name="name">Front Office Manager</field>
+        <field name="department_id" ref="department_receptionist"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- PHARMACIST REPORTING PERSONS -->
+    <!-- ================================================= -->
+
+    <record id="reporting_chief_pharmacist" model="hospital.reporting.person">
+        <field name="name">Chief Pharmacist</field>
+        <field name="department_id" ref="department_pharmacist"/>
+    </record>
+
+    <record id="reporting_pharmacy_manager" model="hospital.reporting.person">
+        <field name="name">Pharmacy Manager</field>
+        <field name="department_id" ref="department_pharmacist"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- NURSE REPORTING PERSONS -->
+    <!-- ================================================= -->
+
+    <record id="reporting_head_nurse" model="hospital.reporting.person">
+        <field name="name">Head Nurse</field>
+        <field name="department_id" ref="department_nurse"/>
+    </record>
+
+    <record id="reporting_nursing_supervisor" model="hospital.reporting.person">
+        <field name="name">Nursing Supervisor</field>
+        <field name="department_id" ref="department_nurse"/>
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- STAFF REPORTING PERSONS -->
+    <!-- ================================================= -->
+
+    <record id="reporting_admin_manager" model="hospital.reporting.person">
+        <field name="name">Admin Manager</field>
+        <field name="department_id" ref="department_staff"/>
+    </record>
+
+    <record id="reporting_operations_manager" model="hospital.reporting.person">
+        <field name="name">Operations Manager</field>
+        <field name="department_id" ref="department_staff"/>
+    </record>
+
+</odoo>

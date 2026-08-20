@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    <!-- ================================================= -->
+    <!-- HOSPITAL DASHBOARD FORM -->
+    <!-- ================================================= -->
+
+    <record id="view_hospital_dashboard_form" model="ir.ui.view">
+
+        <field name="name">hospital.dashboard.form</field>
+        <field name="model">hospital.dashboard</field>
+
+        <field name="arch" type="xml">
+
+            <form>
+
+                <sheet>
+
+                    <!-- Dashboard Title -->
+
+                    <div class="oe_title">
+
+                        <h1>
+                            <field name="name" readonly="1"/>
+                        </h1>
+
+                    </div>
+
+
+                    <!-- Statistics -->
+
+                    <div class="row">
+
+                        <!-- Total Users -->
+
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="card mb-3">
+
+                                <div class="card-body">
+
+                                    <h3>
+                                        👥 Total Users
+                                    </h3>
+
+                                    <h1>
+                                        <field
+                                            name="total_users"
+                                            readonly="1"
+                                        />
+                                    </h1>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Doctors -->
+
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="card mb-3">
+
+                                <div class="card-body">
+
+                                    <h3>
+                                        👨‍⚕️ Doctors
+                                    </h3>
+
+                                    <h1>
+                                        <field
+                                            name="doctor_count"
+                                            readonly="1"
+                                        />
+                                    </h1>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Nurses -->
+
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="card mb-3">
+
+                                <div class="card-body">
+
+                                    <h3>
+                                        👩‍⚕️ Nurses
+                                    </h3>
+
+                                    <h1>
+                                        <field
+                                            name="nurse_count"
+                                            readonly="1"
+                                        />
+                                    </h1>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Pharmacists -->
+
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="card mb-3">
+
+                                <div class="card-body">
+
+                                    <h3>
+                                        💊 Pharmacists
+                                    </h3>
+
+                                    <h1>
+                                        <field
+                                            name="pharmacist_count"
+                                            readonly="1"
+                                        />
+                                    </h1>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Receptionists -->
+
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="card mb-3">
+
+                                <div class="card-body">
+
+                                    <h3>
+                                        🧑‍💼 Receptionists
+                                    </h3>
+
+                                    <h1>
+                                        <field
+                                            name="receptionist_count"
+                                            readonly="1"
+                                        />
+                                    </h1>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Staff -->
+
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="card mb-3">
+
+                                <div class="card-body">
+
+                                    <h3>
+                                        👤 Staff
+                                    </h3>
+
+                                    <h1>
+                                        <field
+                                            name="staff_count"
+                                            readonly="1"
+                                        />
+                                    </h1>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </sheet>
+
+            </form>
+
+        </field>
+
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- DASHBOARD ACTION -->
+    <!-- ================================================= -->
+
+    <record id="action_hospital_dashboard" model="ir.actions.act_window">
+
+        <field name="name">Hospital Dashboard</field>
+
+        <field name="res_model">hospital.dashboard</field>
+
+        <field name="view_mode">form</field>
+
+        <field name="view_id" ref="view_hospital_dashboard_form"/>
+
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- DASHBOARD RECORD -->
+    <!-- ================================================= -->
+
+    <record id="hospital_dashboard_main" model="hospital.dashboard">
+
+        <field name="name">Hospital Dashboard</field>
+
+    </record>
+
+</odoo>

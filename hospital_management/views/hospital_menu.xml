@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    <!-- Hospital Management -->
+    <menuitem
+        id="menu_hospital_management"
+        name="Hospital Management"
+        sequence="10"
+        groups="hospital_management.group_hospital_admin,hospital_management.group_hospital_user"
+    />
+
+
+    <!-- Dashboard -->
+    <menuitem
+        id="menu_hospital_dashboard"
+        name="Dashboard"
+        parent="menu_hospital_management"
+        action="action_hospital_dashboard"
+        sequence="10"
+        groups="hospital_management.group_hospital_admin,hospital_management.group_hospital_user"
+    />
+
+
+    <!-- Users -->
+    <menuitem
+        id="menu_hospital_users"
+        name="Users"
+        parent="menu_hospital_management"
+        action="action_hospital_users"
+        sequence="20"
+        groups="hospital_management.group_hospital_admin"
+    />
+
+</odoo>

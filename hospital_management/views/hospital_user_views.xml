@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    <!-- ================================================= -->
+    <!-- HOSPITAL USERS LIST -->
+    <!-- ================================================= -->
+
+    <record id="view_hospital_user_list" model="ir.ui.view">
+
+        <field name="name">hospital.user.list</field>
+        <field name="model">hospital.user</field>
+
+        <field name="arch" type="xml">
+
+            <list>
+
+                <field name="employee_id"/>
+                <field name="name"/>
+                <field name="login"/>
+                <field name="email"/>
+                <field name="department_id"/>
+                <field name="designation_id"/>
+                <field name="reporting_to_id"/>
+                <field name="active"/>
+
+            </list>
+
+        </field>
+
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- HOSPITAL USER FORM -->
+    <!-- ================================================= -->
+
+    <record id="view_hospital_user_form" model="ir.ui.view">
+
+        <field name="name">hospital.user.form</field>
+        <field name="model">hospital.user</field>
+
+        <field name="arch" type="xml">
+
+            <form>
+
+                <sheet>
+
+                    <group>
+
+                        <!-- PERSONAL DETAILS -->
+
+                        <group>
+
+                            <field name="name"/>
+                            <field name="employee_id"/>
+                            <field name="login"/>
+                            <field name="email"/>
+                            <field name="mobile"/>
+                            <field name="date_of_birth"/>
+                            <field name="gender"/>
+
+                        </group>
+
+
+                        <!-- ORGANIZATION DETAILS -->
+
+                        <group>
+
+                            <field name="department_id"/>
+
+                            <field
+                                name="designation_id"
+                                domain="[('department_id', '=', department_id)]"
+                            />
+
+                            <field
+                                name="reporting_to_id"
+                                domain="[('department_id', '=', department_id)]"
+                            />
+
+                        </group>
+
+                    </group>
+
+
+                    <!-- ADDRESS -->
+
+                    <group>
+
+                        <field name="address"/>
+
+                        <field name="active"/>
+
+                    </group>
+
+                </sheet>
+
+            </form>
+
+        </field>
+
+    </record>
+
+
+    <!-- ================================================= -->
+    <!-- HOSPITAL USERS ACTION -->
+    <!-- ================================================= -->
+
+    <record id="action_hospital_users" model="ir.actions.act_window">
+
+        <field name="name">Hospital Users</field>
+        <field name="res_model">hospital.user</field>
+        <field name="view_mode">list,form</field>
+
+    </record>
+
+</odoo>
